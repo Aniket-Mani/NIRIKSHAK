@@ -1,13 +1,20 @@
-# NIRIKSHAK: Automated Handwritten Answer Script Evaluation 🚀
+<div align="center">
 
-**Natural Inspection and Reading of Image-based Knowledge from Student's Handwritten Answer scripts using Kosine similarity**
+<img src="./profile/hero.svg" alt="NIRIKSHAK — handwritten assessment pipeline" width="100%" />
 
+### Handwritten work in. Reviewable marksheets out.
 
+**OCR → answer extraction → semantic comparison → reports**
 
-NIRIKSHAK is an innovative web application designed to **automate the evaluation of handwritten answer scripts**, providing efficient and accurate marks. It leverages advanced OCR, Natural Language Processing (NLP), and Large Language Models (LLMs) to streamline the traditionally tedious grading process for educational institutions.
+[Pipeline](#automated-evaluation-pipeline) · [Roles](#user-management--interface) · [Setup](#steps) · [Usage](#usage-instructions)
+
+</div>
+
+NIRIKSHAK is a role-based assessment application for processing handwritten answer scripts. It combines OCR and language-model-assisted extraction with sentence-embedding similarity, then generates individual and class-level result reports.
+
+> **Scoring note:** Similarity-based scoring is an automated aid. Review extracted text and marks before using results for consequential academic decisions.
 
 ---
-
 ## 🌟 Goals
 
 -   Provide an efficient and accurate system for **automated grading** of handwritten answer scripts.  
@@ -124,7 +131,7 @@ Ensure you have the following installed on your system:
 1.  **Clone the repository:**
 
     ```bash
-    git clone [https://github.com/your-username/NIRIKSHAK.git](https://github.com/your-username/NIRIKSHAK.git)
+    git clone [https://github.com/Aniket-Mani/NIRIKSHAK.git](https://github.com/your-username/NIRIKSHAK.git)
     cd NIRIKSHAK
     ```
 
